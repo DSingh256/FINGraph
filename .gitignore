@@ -1,0 +1,43 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+
+# --- Data: raw and processed datasets stay out of Git ---
+data/raw/*
+data/processed/*
+data/aml/
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# --- Model checkpoints and experiment outputs ---
+experiments/models/*
+experiments/results/*
+!experiments/models/.gitkeep
+!experiments/results/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+*.parquet
+
+# --- MLflow / logs ---
+mlruns/
+logs/
+*.log
+
+# --- Environment ---
+.env
+.env.*
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# --- Local tool state ---
+.freebuff/
